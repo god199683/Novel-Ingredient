@@ -2,10 +2,12 @@
 
 현실·판타지 생물의 개인용 부산물 도감입니다. 생물 분류, 고기 부위·알·탈피물·분비물, 독성·해독 안내, 가공·활용, 사육·재배·보전 정보를 기록하고 업데이트합니다.
 
+분류 경로의 상위 종(뱀·포유류·조류·어류·식물)에서 공통 부산물을 상속하고, 독성·화염·비늘·난생 등 입력 특성으로 판타지 고유 부산물을 자동 제안합니다. 자동 제안 결과는 저장 전 자유롭게 수정할 수 있습니다.
+
 ## 실행
 
 1. `.env.example`을 `.env.local`로 복사합니다.
-2. Supabase SQL Editor에서 `supabase/schema.sql`을 실행합니다.
+2. Supabase SQL Editor에서 `supabase/schema.sql`을 실행합니다. 기존에 실행했다면 같은 파일을 다시 실행해 부산물의 획득 방식·주기·출처 열을 추가합니다.
 3. Supabase Dashboard → Authentication → Providers → Email에서 **Confirm email**을 해제합니다. 화면은 아이디만 받지만, 내부적으로 `아이디@novel-ingredient.local`을 인증 식별자로 사용합니다.
 4. `npm run dev`
 
